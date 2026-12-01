@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", //версия JS
+    "strict": true,
+    "noEmitOnError": true //запрет создавать JS при ошибках
+  },
+  "files": ["index.ts"]
+}
